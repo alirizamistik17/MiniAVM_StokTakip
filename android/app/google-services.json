@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "274852661163",
+    "project_id": "bimilyoncu-stok",
+    "storage_bucket": "bimilyoncu-stok.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:274852661163:android:7d9c5df3cbff3c24b6f4ee",
+        "android_client_info": {
+          "package_name": "com.example.bimilyoncu_stok"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIMe-FQZZLwPWd1zJalO_qSujD3sYel5Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
